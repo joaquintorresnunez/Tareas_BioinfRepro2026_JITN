@@ -1,0 +1,19 @@
+Uploaded_variation	Location	Ref	Allele	SYMBOL	Consequence	IMPACT	Amino_acids	ClinVar	ClinVar_CLNSIG	ClinVar_CLNDN	CADD_PHRED
+.	1:43804232	C	T	MPL	missense_variant	MODERATE	P/S	NA			23.8
+rs201605136	2:198257299	G	GGC	SF3B1	intron_variant	MODIFIER		NA			0.703
+rs12621129	2:198265350	T	C	SF3B1	intron_variant	MODIFIER		NA			0.418
+rs788019	2:198266943	C	T	SF3B1	intron_variant	MODIFIER		NA			0.729
+rs138257527	4:55130161	AT	A	PDGFRA	intron_variant	MODIFIER		NA			3.707
+.	4:55156691	A	C	PDGFRA	missense_variant	MODERATE	E/A	NA			22.7
+rs17652080	5:149514699	A	G	PDGFRB	intron_variant	MODIFIER		1213149	Likely_benign	not_provided	0.885
+.	7:140434574	CA	C	BRAF	splice_region_variant&splice_polypyrimidine_tract_variant&intron_variant	LOW		44821	Benign/Likely_benign	Noonan_syndrome_and_Noonan-related_syndrome+not_specified+not_provided+RASopathy	4.298
+.	7:140434586	GA	G	BRAF	splice_polypyrimidine_tract_variant&intron_variant	LOW		NA			0.059
+.	7:140550134	C	A	BRAF	intron_variant	MODIFIER		NA			7.685
+.	8:79652437	A	T	IL7	intron_variant	MODIFIER		NA			8.582
+.	9:133747708	A	G	ABL1	intron_variant	MODIFIER		NA			0.803
+.	10:89720633	CTTT	C	PTEN	splice_polypyrimidine_tract_variant&intron_variant	LOW		229656	Conflicting_classifications_of_pathogenicity	Breast_and/or_ovarian_cancer+Hereditary_cancer-predisposing_syndrome+not_provided+PTEN_hamartoma_tumor_syndrome	4.946
+.	11:118359543	A	G	KMT2A	intron_variant	MODIFIER		NA			4.168
+.	11:118362106	AC	A	KMT2A	intron_variant	MODIFIER		NA			NA
+rs1933437	13:28624294	G	A	FLT3	missense_variant	MODERATE	T/M	134447	Benign	not_provided+not_specified	21
+.	13:48934140	A	AT	RB1	splice_polypyrimidine_tract_variant&intron_variant	LOW		1661414	Benign/Likely_benign	Retinoblastoma+RB1-related_disorder+Hereditary_cancer-predisposing_syndrome	13.08
+.	19:17955249	A	G	JAK3	splice_polypyrimidine_tract_variant&intron_variant	LOW		NA			10.63
